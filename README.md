@@ -27,7 +27,7 @@ class User {
     // enviar correo de bienvenida
   }
 }
-✅ Ejemplo correcto
+### ✅ Ejemplo correcto
 
 Separando responsabilidades en clases diferentes:
 
